@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+  html, body {
+    @apply bg-bg text-text font-sans antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    @apply bg-primary text-bg;
+  }
+}
+
+@layer components {
+  .brutal-border {
+    @apply border border-neutral-800;
+  }
+  
+  .brutal-btn {
+    @apply bg-transparent text-text border border-neutral-800 px-6 py-3 font-semibold uppercase tracking-wider text-sm transition-all duration-300 rounded-md hover:border-primary hover:text-primary;
+  }
+  
+  .brutal-card {
+    @apply bg-surface border border-neutral-800 p-8 rounded-lg transition-colors duration-300;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-bg border-l border-neutral-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-neutral-800 rounded-lg;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-neutral-600;
+}
+
+/* Lenis Smooth Scroll Fixes */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+@keyframes scroll-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 16px)); } /* Designed specifically for gap-8 (32px) */
+}
+
+@keyframes scroll-pills {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 12px)); } /* Designed for gap-6 (24px) */
+}
