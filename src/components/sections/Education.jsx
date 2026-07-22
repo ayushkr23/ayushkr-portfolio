@@ -4,7 +4,7 @@ const educationData = [
   {
     institution: "Lovely Professional University",
     degree: "Bachelor of Technology - Computer Science",
-    score: "CGPA: 7.26",
+    score: "CGPA: 7.57",
     duration: "Aug '23 - Present",
     location: "Phagwara, Punjab"
   },

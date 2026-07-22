@@ -112,7 +112,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.5 }}
             className="flex flex-wrap gap-4"
           >
-            <a href="/Ayush Resume2.pdf" download="Ayush Resume2.pdf" className="brutal-btn flex items-center gap-2 group">
+            <a href="/Ayush Resume.pdf" download="Ayush Resume.pdf" className="brutal-btn flex items-center gap-2 group">
               <Download size={18} className="group-hover:-translate-y-1 transition-transform" />
               DOWNLOAD CV
             </a>

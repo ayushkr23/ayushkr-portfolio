@@ -33,14 +33,14 @@ const AnimatedStat = ({ from = 0, to, suffix = "+", isInfinity = false }) => {
 const stats = [
   { 
     label: "PROJECTS", 
-    value: 5, 
+    value: 6, 
     suffix: "+",
     initial: { x: 20, y: 30, rotate: -15, opacity: 0, scale: 0.8 }, 
     animate: { x: -75, y: 0, rotate: -6, opacity: 1, scale: 1 }
   },
   { 
     label: "CERTIFICATIONS", 
-    value: 6, 
+    value: 8, 
     suffix: "+",
     initial: { x: -20, y: -20, rotate: 20, opacity: 0, scale: 0.8 }, 
     animate: { x: 75, y: 0, rotate: 6, opacity: 1, scale: 1 }

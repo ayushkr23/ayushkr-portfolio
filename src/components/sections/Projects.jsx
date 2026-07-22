@@ -12,6 +12,14 @@ const projects = [
     live: "https://infinitedev.onrender.com/"
   },
   {
+    title: "Banking Credit Risk Analytics",
+    subtitle: "AI Risk Platform",
+    tech: ["Python", "Streamlit", "Scikit-Learn", "Joblib"],
+    description: "Built an AI-driven credit risk analytics platform that classifies customer loan default risk using logistic regression and real-time financial insights.",
+    github: "https://github.com/ayushkr23/Banking-Credit-Risk-Analytics-Platform",
+    live: "https://banking-credit-risk-analytics.streamlit.app/"
+  },
+  {
     title: "FlyPredict - Flight Fare",
     subtitle: "Machine Learning",
     tech: ["Python", "Streamlit", "Scikit", "Pandas"],

@@ -31,7 +31,7 @@ const achievements = [
     description: "Successfully solved algorithmic problems, demonstrating strong logical thinking, optimization skills, and mastery of data structures.",
     icon: <Trophy size={32} />,
     isCounter: true,
-    counterTarget: 200,
+    counterTarget: 350,
     counterLabel: "LeetCode Questions Solved"
   },
   {

@@ -19,8 +19,8 @@ export default function Resume() {
              initial={{ opacity: 0, x: 20 }}
              whileInView={{ opacity: 1, x: 0 }}
              viewport={{ once: true }}
-             href="/Ayush Resume2.pdf"
-             download="Ayush Resume2.pdf"
+             href="/Ayush Resume.pdf"
+             download="Ayush Resume.pdf"
              className="flex items-center gap-2 border border-neutral-700 hover:border-primary text-white hover:text-primary px-6 py-2 rounded-full uppercase text-xs font-bold tracking-widest transition-all hover:bg-primary/10"
            >
              <Download size={14} /> Download PDF
@@ -60,7 +60,7 @@ export default function Resume() {
                    <div className="font-bold text-white uppercase text-xs tracking-wider">Languages:</div>
                    <div>Python, Java, JavaScript</div>
                    <div className="font-bold text-white uppercase text-xs tracking-wider pt-2 md:pt-0">Frameworks:</div>
-                   <div>HTML, CSS, TensorFlow, Apache Hadoop, React, Framer, GSAP</div>
+                   <div>HTML, CSS, TensorFlow, Apache Hadoop, Apache Cassandra, React, Framer, GSAP</div>
                    <div className="font-bold text-white uppercase text-xs tracking-wider pt-2 md:pt-0">ML Libraries:</div>
                    <div>Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn</div>
                    <div className="font-bold text-white uppercase text-xs tracking-wider pt-2 md:pt-0">Tools/Platforms:</div>
@@ -76,6 +76,19 @@ export default function Resume() {
                 
                 <div className="mb-6">
                    <div className="flex flex-col md:flex-row justify-between md:items-center mb-2">
+                     <h4 className="font-bold text-white uppercase tracking-wider">Banking Credit Risk Analytics Platform</h4>
+                     <span className="text-xs font-bold text-primary">Apr' 26 – May' 26</span>
+                   </div>
+                   <ul className="list-disc pl-5 space-y-1 text-neutral-400">
+                      <li>Engineered an AI-powered credit risk classification system using logistic regression to identify potential loan default risk from customer financial data.</li>
+                      <li>Conducted exploratory analysis, preprocessing, SMOTE balancing, feature transformation, and comparative evaluation across multiple machine learning models.</li>
+                      <li>Implemented an interactive Streamlit platform delivering real-time risk assessment, probability scoring, and explainable AI-driven financial insights.</li>
+                      <li><span className="font-bold text-white">Tech:</span> NumPy, Pandas, Scikit-learn, Joblib, Seaborn</li>
+                   </ul>
+                </div>
+
+                <div className="mb-6">
+                   <div className="flex flex-col md:flex-row justify-between md:items-center mb-2">
                      <h4 className="font-bold text-white uppercase tracking-wider">InfiniteDev – Multi-Language Online Compiler & IDE</h4>
                      <span className="text-xs font-bold text-primary">Feb' 26 – Mar' 26</span>
                    </div>
@@ -87,7 +100,7 @@ export default function Resume() {
                    </ul>
                 </div>
 
-                <div className="mb-6">
+                <div>
                    <div className="flex flex-col md:flex-row justify-between md:items-center mb-2">
                      <h4 className="font-bold text-white uppercase tracking-wider">LPU Chatbot</h4>
                      <span className="text-xs font-bold text-primary">Feb' 25 – Aug' 25</span>
@@ -97,19 +110,6 @@ export default function Resume() {
                       <li>Added a smart fallback system that generates helpful responses even when the user's question is not directly available in the dataset.</li>
                       <li>Created a reliable support tool that improved the way students access campus information and reduced manual queries.</li>
                       <li><span className="font-bold text-white">Tech:</span> Python, Ollama, AI, JSON</li>
-                   </ul>
-                </div>
-
-                <div>
-                   <div className="flex flex-col md:flex-row justify-between md:items-center mb-2">
-                     <h4 className="font-bold text-white uppercase tracking-wider">Space Mission Launch Analysis</h4>
-                     <span className="text-xs font-bold text-primary">Mar' 25 – Apr' 25</span>
-                   </div>
-                   <ul className="list-disc pl-5 space-y-1 text-neutral-400">
-                      <li>Studied a global space-mission dataset to understand how different space agencies perform, how missions succeed or fail, and how launch activity has grown.</li>
-                      <li>Cleaned the dataset and used Python libraries to explore patterns, compare mission metrics, and visualize key insights clearly.</li>
-                      <li>Delivered a detailed analysis that highlighted mission trends, launch success rates, and observations useful for the space industry.</li>
-                      <li><span className="font-bold text-white">Tech:</span> Python (NumPy, Pandas, Matplotlib, Seaborn)</li>
                    </ul>
                 </div>
              </section>
@@ -140,15 +140,15 @@ export default function Resume() {
                       <h3 className="text-xl font-bold uppercase tracking-widest text-primary mb-4 border-b border-neutral-800 pb-2">Certifications</h3>
                       <ul className="space-y-2">
                          <li className="flex justify-between">
-                            <span className="text-white">Data Analysis with Python</span>
-                            <span className="text-primary text-xs">Jun' 25</span>
+                            <span className="text-white">Oracle Data Platform 2025 Certified Foundations Associate</span>
+                            <span className="text-primary text-xs">May' 26</span>
                          </li>
                          <li className="flex justify-between">
-                            <span className="text-white">Cloud Computing</span>
+                            <span className="text-white">Cloud Computing | NPTEL - IIT Kharagpur</span>
                             <span className="text-primary text-xs">May' 25</span>
                          </li>
                          <li className="flex justify-between">
-                            <span className="text-white">Responsive Web Design</span>
+                            <span className="text-white">Responsive Web Design | FreeCodeCamp</span>
                             <span className="text-primary text-xs">Dec' 23</span>
                          </li>
                       </ul>
@@ -163,7 +163,7 @@ export default function Resume() {
                            Successfully finished Google's Arcade learning challenge, demonstrating continuous learning.
                          </li>
                          <li>
-                           <span className="font-bold text-white block">Solved 200+ Problems on LeetCode:</span>
+                           <span className="font-bold text-white block">Solved 350+ Problems on LeetCode:</span>
                            Strengthened foundational Data Structures and Algorithms skills by consistently practicing coding problems.
                          </li>
                       </ul>
@@ -181,7 +181,7 @@ export default function Resume() {
                       </div>
                       <div className="flex justify-between text-neutral-400">
                          <span>B.Tech - Computer Science</span>
-                         <span className="text-white font-bold">CGPA: 7.26</span>
+                         <span className="text-white font-bold">CGPA: 7.57</span>
                       </div>
                       <div className="text-xs text-neutral-500 mt-1">Aug' 23 - Present</div>
                    </div>

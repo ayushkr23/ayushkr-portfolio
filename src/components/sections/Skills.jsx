@@ -4,7 +4,7 @@ import {
   FaDatabase, FaChartBar, FaChartLine, FaChartPie, FaFileExcel, 
   FaGoogle, FaCode, FaRobot, FaCalculator, FaTable, FaNodeJs, FaServer
 } from "react-icons/fa";
-import { SiJavascript, SiTailwindcss, SiFramer, SiMysql, SiTensorflow } from "react-icons/si";
+import { SiJavascript, SiTailwindcss, SiFramer, SiMysql, SiTensorflow, SiApachecassandra } from "react-icons/si";
 
 const skillCategories = [
   {
@@ -22,6 +22,7 @@ const skillCategories = [
     skills: [
       { name: "TensorFlow", icon: SiTensorflow },
       { name: "Apache Hadoop", icon: FaDatabase },
+      { name: "Apache Cassandra", icon: SiApachecassandra },
       { name: "React.js", icon: FaReact },
       { name: "Framer Motion", icon: SiFramer },
       { name: "GSAP", icon: FaCode },

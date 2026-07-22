@@ -3,11 +3,15 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Award, ArrowRight, ExternalLink } from 'lucide-react';
 
 const certifications = [
+  { title: "Oracle Data Platform 2025 Certified Foundations Associate", issuer: "Oracle", link: "https://drive.google.com/file/d/1GhWjFeQmhxS6TD6x2EcYZThBiSywij2g/view" },
+  { title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate", issuer: "Oracle", link: "https://drive.google.com/file/d/1Y7O96BNB2Fhoy-BEYpE7RbY8OI-bs9gr/view?usp=drive_link" },
+  { title: "Cloud Computing", issuer: "NPTEL IIT Kharagpur", link: "https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs11/Course/NPTEL25CS11S133730068904231186.pdf" },
+  { title: "Dynamic Programming Camp", issuer: "AlgoUniversity", link: "https://d3uam8jk4sa4y4.cloudfront.net/static/certificates/Dynamic_Programming_camp/ayush-kumar.png" },
+  { title: "Responsive Web Design", issuer: "FreeCodeCamp", link: "https://www.freecodecamp.org/certification/ayushcode/responsive-web-design" },
+  { title: "Python Essentials 1", issuer: "Cisco Networking Academy", link: "https://drive.google.com/file/d/1IRhecjmCdIISqhAUPDhWQEPzGx23grdr/view?usp=drive_link" },
   { title: "Software Engineering Job Simulation", issuer: "JPMorganChase / Forage", link: "https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_694538bdbb07881bfd3e15b1_1771850577541_completion_certificate.pdf" },
   { title: "Generative AI", issuer: "Disha AI", link: "#" },
-  { title: "Data Analysis with Python", issuer: "Cognitive Classes", link: "https://courses.cognitiveclass.ai/certificates/defb5237960b47c588b18dcf2d050dd9" },
-  { title: "Cloud Computing", issuer: "NPTEL IIT Kharagpur", link: "https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs11/Course/NPTEL25CS11S133730068904231186.pdf" },
-  { title: "Responsive Web Design", issuer: "FreeCodeCamp", link: "https://www.freecodecamp.org/certification/ayushcode/responsive-web-design" }
+  { title: "Data Analysis with Python", issuer: "Cognitive Classes", link: "https://courses.cognitiveclass.ai/certificates/defb5237960b47c588b18dcf2d050dd9" }
 ];
 
 export default function Certifications() {
